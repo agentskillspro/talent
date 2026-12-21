@@ -11,7 +11,9 @@ Everyone listed here has had at least one pull request merged in a public [agent
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/shreyashkaushal42111-beep.png?size=96" width="40" height="40" alt="shreyashkaushal42111-beep"> | [Shreyash Kaushal](people/shreyashkaushal42111-beep.md) · [@shreyashkaushal42111-beep](https://github.com/shreyashkaushal42111-beep) | Final-year B.Tech student building Python and GenAI tools | Open to offers · part-time · remote | Python, Django, retrieval, agent workflows | [2](https://github.com/search?q=org%3Aagentskillspro+is%3Apublic+is%3Apr+is%3Amerged+author%3Ashreyashkaushal42111-beep&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
