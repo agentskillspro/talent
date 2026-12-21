@@ -3,7 +3,7 @@ github: shreyashkaushal42111-beep
 name: Shreyash Kaushal
 headline: Final-year B.Tech student building Python and GenAI tools
 availability: open-to-offers
-open_to: internships
+open_to: part-time
 work_mode: remote
 location: India
 timezone: UTC+05:30
