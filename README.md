@@ -13,6 +13,7 @@ Everyone listed here has had at least one pull request merged in a public [agent
 <!-- directory:start -->
 | | Who | What they do | Availability | Areas | Merged PRs |
 |---|---|---|---|---|---|
+| <img src="https://github.com/DattaDhebe.png?size=96" width="40" height="40" alt="DattaDhebe"> | [Datta Dhebe](people/dattadhebe.md) · [@DattaDhebe](https://github.com/DattaDhebe) | Backend engineer building tools for coding agents in Python and Rust | Open to offers · contract, collaboration · remote | Python, Rust, Agent Skills, MCP, automated testing | [2](https://github.com/search?q=org%3Aagentskillspro+is%3Apublic+is%3Apr+is%3Amerged+author%3ADattaDhebe&type=pullrequests) |
 | <img src="https://github.com/shreyashkaushal42111-beep.png?size=96" width="40" height="40" alt="shreyashkaushal42111-beep"> | [Shreyash Kaushal](people/shreyashkaushal42111-beep.md) · [@shreyashkaushal42111-beep](https://github.com/shreyashkaushal42111-beep) | Final-year B.Tech student building Python and GenAI tools | Open to offers · part-time · remote | Python, Django, retrieval, agent workflows | [2](https://github.com/search?q=org%3Aagentskillspro+is%3Apublic+is%3Apr+is%3Amerged+author%3Ashreyashkaushal42111-beep&type=pullrequests) |
 <!-- directory:end -->
 
